@@ -54,41 +54,44 @@ The list below show solely my published work, ongoing projects are not included.
 ## Other publications
 
 {: .pubs }
-1. [**Anti-scale regulations: China and Europe’s rivalry over AI**](https://agendapublica.es/noticia/20616/anti-scale-regulations-china-and-europe-rivalry-over-ai) **(2026)** *(with David García García)*<br>
+1. [**Don’t Put Türkiye in the Same Basket as Russia and China**](https://daktilo1984.com/d84intelligence/dont-put-turkiye-in-the-same-basket-as-russia-and-china/) **(2026)** *(with Asuman Kübra Baş)*<br>
+   *Daktilo1984*, 11 September 2026.
+
+2. [**Anti-scale regulations: China and Europe’s rivalry over AI**](https://agendapublica.es/noticia/20616/anti-scale-regulations-china-and-europe-rivalry-over-ai) **(2026)** *(with David García García)*<br>
    *Agenda Pública.*
 
-2. [**Ruling The Spanish Void: What Spain’s Social Democratic Party Can Teach European Liberal Democracies About Party Politics**](https://revdem.ceu.edu/2025/08/15/ruling-the-spanish-void/) **(2025)**<br>
+3. [**Ruling The Spanish Void: What Spain’s Social Democratic Party Can Teach European Liberal Democracies About Party Politics**](https://revdem.ceu.edu/2025/08/15/ruling-the-spanish-void/) **(2025)**<br>
    *Review of Democracy.*
 
-3. [**Agreements between the United Kingdom and the EU signal the end of the Brexit dream (in Spanish)**](https://agendapublica.es/noticia/19868/reino-unido-ue-acuerdos-defensa-cooperacion-brexit-starmer-global-britain) **(2025)**<br>
+4. [**Agreements between the United Kingdom and the EU signal the end of the Brexit dream (in Spanish)**](https://agendapublica.es/noticia/19868/reino-unido-ue-acuerdos-defensa-cooperacion-brexit-starmer-global-britain) **(2025)**<br>
    *Agenda Pública.*
 
-4. [**Could Trump’s presidency boost EU–China climate cooperation?**](https://blogs.lse.ac.uk/europpblog/2025/03/17/could-trumps-presidency-boost-eu-china-climate-cooperation/) **(2025)**<br>
+5. [**Could Trump’s presidency boost EU–China climate cooperation?**](https://blogs.lse.ac.uk/europpblog/2025/03/17/could-trumps-presidency-boost-eu-china-climate-cooperation/) **(2025)**<br>
    *LSE European Politics and Policy (EUROPP).*
 
-5. [**Summer Institute in Computational Social Sciences Barcelona**](https://blogs.ed.ac.uk/cdcs/2025/03/25/summer-institute-in-computational-social-sciences-barcelona/) **(2025)**<br>
+6. [**Summer Institute in Computational Social Sciences Barcelona**](https://blogs.ed.ac.uk/cdcs/2025/03/25/summer-institute-in-computational-social-sciences-barcelona/) **(2025)**<br>
    *Centre for Data, Culture and Society.*
 
-6. [**Winners cannot be losers: the uncertain outcomes of the Spanish general elections**](https://feps-europe.eu/winners-cannot-be-losers-the-uncertain-outcomes-of-the-spanish-general-elections/) **(2023)**<br>
+7. [**Winners cannot be losers: the uncertain outcomes of the Spanish general elections**](https://feps-europe.eu/winners-cannot-be-losers-the-uncertain-outcomes-of-the-spanish-general-elections/) **(2023)**<br>
    *Foundation of European Progressive Studies (FEPS).*
 
-7. [**RENPET Network Residency at ARENA Centre for European Studies**](https://uacesoneurope.ideasoneurope.eu/2023/08/31/renpet-network-residency-at-arena-centre-for-european-studies-university-of-oslo/) **(2023)**<br>
+8. [**RENPET Network Residency at ARENA Centre for European Studies**](https://uacesoneurope.ideasoneurope.eu/2023/08/31/renpet-network-residency-at-arena-centre-for-european-studies-university-of-oslo/) **(2023)**<br>
    *Ideas on Europe – The UACES Blog.*
 
-8. [**«Convenient Truths. Mapping Climate Agendas of Right-Wing Populist Parties in Europe» by Stella Schaller & Alexander Carius**](https://www.ecologiapolitica.info/wp-content/uploads/2021/07/59.pdf) **(2020)**<br>
+9. [**«Convenient Truths. Mapping Climate Agendas of Right-Wing Populist Parties in Europe» by Stella Schaller & Alexander Carius**](https://www.ecologiapolitica.info/wp-content/uploads/2021/07/59.pdf) **(2020)**<br>
    *Ecología Política*, **59**, 148–151.
 
-9. [**European populist parties, China, and the FDI screening mechanism: how political similarities influence investment decisions**](https://coleurope.on.worldcat.org/oclc/1193005526) **(2020)**<br>
+10. [**European populist parties, China, and the FDI screening mechanism: how political similarities influence investment decisions**](https://coleurope.on.worldcat.org/oclc/1193005526) **(2020)**<br>
    *College of Europe library archive.*
 
-10. [**Populist Radical Right Parties and European Integration: Reform or Reversion?**](http://hdl.handle.net/10810/34763) **(2019)**<br>
+11. [**Populist Radical Right Parties and European Integration: Reform or Reversion?**](http://hdl.handle.net/10810/34763) **(2019)**<br>
     *University of the Basque Country library archive.*
 
-11. **A common radical right front?** **(2019)**<br>
+12. **A common radical right front?** **(2019)**<br>
     Analysis of the parliamentary dynamics of populist radical right parties present in the European Parliament during the 8th legislature.<br>
     *Basque Government sponsored research (available upon request).*
 
-12. **The Basque Country, the European Union, and the Future of Nations.** **(2019)**<br>
+13. **The Basque Country, the European Union, and the Future of Nations.** **(2019)**<br>
     *Agirre Lehendakari Center Think Tank (available upon request).*
 
 <p class="updated">Updated: October 2026</p>
